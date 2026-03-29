@@ -1,0 +1,23 @@
+{
+  "name": "INOIATECH OleoQuick Assist",
+  "short_name": "OleoQuick",
+  "description": "Calculateur pratique de substitution du tourteau de soja par le colza et le tournesol.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF5E8",
+  "theme_color": "#7A4E1D",
+  "orientation": "portrait-primary",
+  "icons": [
+  {
+    "src": "assets/icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  },
+  {
+    "src": "assets/icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+]
+}
